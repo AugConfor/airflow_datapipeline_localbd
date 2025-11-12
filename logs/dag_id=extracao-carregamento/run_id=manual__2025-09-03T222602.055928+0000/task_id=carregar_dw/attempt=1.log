@@ -1,0 +1,31 @@
+[2025-09-03T22:26:07.226+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: extracao-carregamento.carregar_dw manual__2025-09-03T22:26:02.055928+00:00 [queued]>
+[2025-09-03T22:26:07.240+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: extracao-carregamento.carregar_dw manual__2025-09-03T22:26:02.055928+00:00 [queued]>
+[2025-09-03T22:26:07.242+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-09-03T22:26:07.294+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): carregar_dw> on 2025-09-03 22:26:02.055928+00:00
+[2025-09-03T22:26:07.305+0000] {standard_task_runner.py:60} INFO - Started process 375 to run task
+[2025-09-03T22:26:07.310+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'extracao-carregamento', 'carregar_dw', 'manual__2025-09-03T22:26:02.055928+00:00', '--job-id', '10', '--raw', '--subdir', 'DAGS_FOLDER/extracao_carregamento.py', '--cfg-path', '/tmp/tmp4opv7t9x']
+[2025-09-03T22:26:07.315+0000] {standard_task_runner.py:88} INFO - Job 10: Subtask carregar_dw
+[2025-09-03T22:26:07.375+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.8/site-packages/***/settings.py:194 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-09-03T22:26:07.477+0000] {task_command.py:423} INFO - Running <TaskInstance: extracao-carregamento.carregar_dw manual__2025-09-03T22:26:02.055928+00:00 [running]> on host dabbb599cdd2
+[2025-09-03T22:26:07.982+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='extracao-carregamento' AIRFLOW_CTX_TASK_ID='carregar_dw' AIRFLOW_CTX_EXECUTION_DATE='2025-09-03T22:26:02.055928+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-03T22:26:02.055928+00:00'
+[2025-09-03T22:26:09.837+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/extracao_carregamento.py", line 90, in carregar_postgres
+    cursor.execute(f"INSERT INTO {nomeTabela} VALUES ('{valores}');")
+psycopg2.errors.SyntaxError: syntax error at or near "água"
+LINE 1: ...75-02', '2006-04-28', 'Praça da Costa, 42 Olhos D'água 81626...
+                                                             ^
+
+[2025-09-03T22:26:09.880+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=extracao-carregamento, task_id=carregar_dw, execution_date=20250903T222602, start_date=20250903T222607, end_date=20250903T222609
+[2025-09-03T22:26:10.300+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 10 for task carregar_dw (syntax error at or near "água"
+LINE 1: ...75-02', '2006-04-28', 'Praça da Costa, 42 Olhos D'água 81626...
+                                                             ^
+; 375)
+[2025-09-03T22:26:10.400+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2025-09-03T22:26:10.433+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

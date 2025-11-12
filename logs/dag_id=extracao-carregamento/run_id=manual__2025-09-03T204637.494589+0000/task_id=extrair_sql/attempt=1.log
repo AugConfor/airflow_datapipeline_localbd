@@ -1,0 +1,17 @@
+[2025-09-03T20:46:39.636+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: extracao-carregamento.extrair_sql manual__2025-09-03T20:46:37.494589+00:00 [queued]>
+[2025-09-03T20:46:39.652+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: extracao-carregamento.extrair_sql manual__2025-09-03T20:46:37.494589+00:00 [queued]>
+[2025-09-03T20:46:39.653+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-09-03T20:46:39.850+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): extrair_sql> on 2025-09-03 20:46:37.494589+00:00
+[2025-09-03T20:46:39.902+0000] {standard_task_runner.py:60} INFO - Started process 882 to run task
+[2025-09-03T20:46:39.916+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'extracao-carregamento', 'extrair_sql', 'manual__2025-09-03T20:46:37.494589+00:00', '--job-id', '18', '--raw', '--subdir', 'DAGS_FOLDER/extracao_carregamento.py', '--cfg-path', '/tmp/tmppua0hg92']
+[2025-09-03T20:46:39.960+0000] {standard_task_runner.py:88} INFO - Job 18: Subtask extrair_sql
+[2025-09-03T20:46:40.105+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.8/site-packages/***/settings.py:194 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-09-03T20:46:40.277+0000] {task_command.py:423} INFO - Running <TaskInstance: extracao-carregamento.extrair_sql manual__2025-09-03T20:46:37.494589+00:00 [running]> on host 1efd0bb55de7
+[2025-09-03T20:46:40.870+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='extracao-carregamento' AIRFLOW_CTX_TASK_ID='extrair_sql' AIRFLOW_CTX_EXECUTION_DATE='2025-09-03T20:46:37.494589+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-09-03T20:46:37.494589+00:00'
+[2025-09-03T20:46:40.943+0000] {logging_mixin.py:188} WARNING - /opt/***/dags/extracao_carregamento.py:48 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2025-09-03T20:46:41.658+0000] {logging_mixin.py:188} WARNING - /opt/***/dags/extracao_carregamento.py:48 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2025-09-03T20:46:41.747+0000] {logging_mixin.py:188} WARNING - /opt/***/dags/extracao_carregamento.py:48 UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+[2025-09-03T20:46:41.875+0000] {python.py:201} INFO - Done. Returned value was: None
+[2025-09-03T20:46:41.890+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=extracao-carregamento, task_id=extrair_sql, execution_date=20250903T204637, start_date=20250903T204639, end_date=20250903T204641
+[2025-09-03T20:46:42.004+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-09-03T20:46:42.028+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

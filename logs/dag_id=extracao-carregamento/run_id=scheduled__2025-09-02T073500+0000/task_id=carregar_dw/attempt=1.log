@@ -1,0 +1,28 @@
+[2025-09-04T00:28:03.186+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: extracao-carregamento.carregar_dw scheduled__2025-09-02T07:35:00+00:00 [queued]>
+[2025-09-04T00:28:03.199+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: extracao-carregamento.carregar_dw scheduled__2025-09-02T07:35:00+00:00 [queued]>
+[2025-09-04T00:28:03.200+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-09-04T00:28:03.291+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): carregar_dw> on 2025-09-02 07:35:00+00:00
+[2025-09-04T00:28:03.305+0000] {standard_task_runner.py:60} INFO - Started process 246 to run task
+[2025-09-04T00:28:03.311+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'extracao-carregamento', 'carregar_dw', 'scheduled__2025-09-02T07:35:00+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/extracao_carregamento.py', '--cfg-path', '/tmp/tmp1trykmi8']
+[2025-09-04T00:28:03.314+0000] {standard_task_runner.py:88} INFO - Job 7: Subtask carregar_dw
+[2025-09-04T00:28:03.377+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.8/site-packages/***/settings.py:194 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-09-04T00:28:03.444+0000] {task_command.py:423} INFO - Running <TaskInstance: extracao-carregamento.carregar_dw scheduled__2025-09-02T07:35:00+00:00 [running]> on host 4e7958eb8ebb
+[2025-09-04T00:28:03.976+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='extracao-carregamento' AIRFLOW_CTX_TASK_ID='carregar_dw' AIRFLOW_CTX_EXECUTION_DATE='2025-09-02T07:35:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-02T07:35:00+00:00'
+[2025-09-04T00:28:06.284+0000] {python.py:201} INFO - Done. Returned value was: None
+[2025-09-04T00:28:06.307+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=extracao-carregamento, task_id=carregar_dw, execution_date=20250902T073500, start_date=20250904T002803, end_date=20250904T002806
+[2025-09-04T00:28:06.489+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-09-04T00:28:06.516+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2025-09-04T18:31:54.173+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: extracao-carregamento.carregar_dw scheduled__2025-09-02T07:35:00+00:00 [queued]>
+[2025-09-04T18:31:54.189+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: extracao-carregamento.carregar_dw scheduled__2025-09-02T07:35:00+00:00 [queued]>
+[2025-09-04T18:31:54.191+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-09-04T18:31:54.518+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): carregar_dw> on 2025-09-02 07:35:00+00:00
+[2025-09-04T18:31:54.531+0000] {standard_task_runner.py:60} INFO - Started process 234 to run task
+[2025-09-04T18:31:54.538+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'extracao-carregamento', 'carregar_dw', 'scheduled__2025-09-02T07:35:00+00:00', '--job-id', '7', '--raw', '--subdir', 'DAGS_FOLDER/extracao_carregamento.py', '--cfg-path', '/tmp/tmp1t8utpc4']
+[2025-09-04T18:31:54.543+0000] {standard_task_runner.py:88} INFO - Job 7: Subtask carregar_dw
+[2025-09-04T18:31:54.644+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.8/site-packages/***/settings.py:194 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2025-09-04T18:31:54.720+0000] {task_command.py:423} INFO - Running <TaskInstance: extracao-carregamento.carregar_dw scheduled__2025-09-02T07:35:00+00:00 [running]> on host 01e2b4c2a047
+[2025-09-04T18:31:55.502+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='extracao-carregamento' AIRFLOW_CTX_TASK_ID='carregar_dw' AIRFLOW_CTX_EXECUTION_DATE='2025-09-02T07:35:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-09-02T07:35:00+00:00'
+[2025-09-04T18:32:02.496+0000] {python.py:201} INFO - Done. Returned value was: None
+[2025-09-04T18:32:02.513+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=extracao-carregamento, task_id=carregar_dw, execution_date=20250902T073500, start_date=20250904T183154, end_date=20250904T183202
+[2025-09-04T18:32:02.687+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-09-04T18:32:02.711+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

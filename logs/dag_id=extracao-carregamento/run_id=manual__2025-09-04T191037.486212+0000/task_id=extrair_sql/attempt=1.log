@@ -1,0 +1,2 @@
+[2025-09-04T19:10:37.270+0000] {taskinstance.py:1946} INFO - Dependencies not met for <TaskInstance: extracao-carregamento.extrair_sql manual__2025-09-04T19:10:37.486212+00:00 [queued]>, dependency 'Execution Date' FAILED: Execution date 2025-09-04T19:10:37.486212+00:00 is in the future (the current date is 2025-09-04T19:10:37.270412+00:00).
+[2025-09-04T19:10:37.363+0000] {local_task_job_runner.py:160} INFO - Task is not able to be run
